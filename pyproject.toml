@@ -15,7 +15,7 @@ authors = [
 dependencies = ["click>=8.3.1", "coloredlogs>=15.0.1"]
 
 [project.scripts]
-abc = "alphabet.alphabet:main"
+ascent-calculator = "ascent_calculator:main"
 
 [tool.hatch.version]
-path = "alphabet/__init__.py"
+path = "ascent_calculator.py"
